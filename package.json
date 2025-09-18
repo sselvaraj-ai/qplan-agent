@@ -1,0 +1,27 @@
+{
+  "name": "qplan-agent",
+  "version": "1.0.0",
+  "description": "Quarterly planning tool that generates insights from capacity planning sheets",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "qplan": "./src/cli.js"
+  },
+  "dependencies": {
+    "commander": "^9.5.0",
+    "csv-parser": "^3.2.0",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [
+    "planning",
+    "quarterly",
+    "insights",
+    "capacity"
+  ],
+  "author": "",
+  "license": "MIT"
+}

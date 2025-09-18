@@ -1,0 +1,17 @@
+Engineer,Project,ProjectSize,DevDays,Sprint,Type,Status,StartDate,EndDate,Holidays,PTO,Priority,Dependencies,RiskLevel,Skills
+John Doe,User Authentication,21,15,Sprint-24-Q2-1,Feature,Completed,2024-04-01,2024-04-30,2,1,High,,Low,React Node.js
+John Doe,API Rate Limiting,13,10,Sprint-24-Q2-2,Feature,In Progress,2024-05-01,2024-05-20,1,0,Medium,User Authentication,Medium,Node.js
+Jane Smith,Database Migration,34,20,Sprint-24-Q2-1,Technical Debt,Completed,2024-04-01,2024-05-15,2,2,High,Infrastructure Team,High,PostgreSQL Python
+Jane Smith,Payment Gateway,18,12,Sprint-24-Q2-3,Feature,Planned,2024-06-01,2024-06-25,1,1,High,External API,Medium,React Stripe
+Mike Johnson,Log Monitoring,8,6,Sprint-24-Q2-1,KTLO,Completed,2024-04-01,2024-04-15,1,0,Low,,Low,Python ELK
+Mike Johnson,Security Audit,25,18,Sprint-24-Q2-2,Technical Debt,In Progress,2024-05-01,2024-06-01,2,3,High,,Medium,Security Python
+Sarah Wilson,Mobile App Features,16,12,Sprint-24-Q2-2,Feature,In Progress,2024-05-01,2024-05-30,1,1,Medium,,Low,React Native
+Sarah Wilson,Push Notifications,12,8,Sprint-24-Q2-3,Feature,Planned,2024-06-01,2024-06-20,1,0,Medium,Mobile App Features,Low,React Native Firebase
+Tom Brown,Infrastructure Maintenance,6,4,Sprint-24-Q2-1,KTLO,Completed,2024-04-01,2024-04-10,1,0,Medium,,Low,AWS Docker
+Tom Brown,CI/CD Pipeline,15,12,Sprint-24-Q2-2,Technical Debt,In Progress,2024-05-01,2024-05-25,1,2,High,,Medium,Jenkins Docker
+Lisa Garcia,Customer Dashboard,22,16,Sprint-24-Q2-2,Feature,In Progress,2024-05-01,2024-06-10,2,1,High,,Low,React D3.js
+Lisa Garcia,Analytics API,14,10,Sprint-24-Q2-3,Feature,Planned,2024-06-01,2024-06-25,1,1,Medium,Customer Dashboard,Low,Node.js Python
+David Kim,Bug Fixes Batch 1,5,4,Sprint-24-Q2-1,KTLO,Completed,2024-04-01,2024-04-08,0,0,High,,Low,JavaScript Python
+David Kim,Performance Optimization,19,14,Sprint-24-Q2-2,Technical Debt,In Progress,2024-05-10,2024-06-05,1,2,Medium,,Medium,Node.js React
+Emma Taylor,Email Service,11,8,Sprint-24-Q2-3,Feature,Planned,2024-06-01,2024-06-20,1,1,Medium,,Low,Node.js SendGrid
+Alex Chen,Code Review Automation,9,7,Sprint-24-Q2-1,Technical Debt,Completed,2024-04-05,2024-04-20,1,0,Low,,Low,Python GitHub API

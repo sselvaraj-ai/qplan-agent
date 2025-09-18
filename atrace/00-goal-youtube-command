@@ -1,0 +1,18 @@
+Goal:
+
+Build a /youtube command that finds the best videos from your favorite channels and then analyzes each creator's winning formula.
+
+To do:
+
+1. explore solutions with claude
+
+2. set permissions to auto-approve changes
+
+3. write a spec for the slash command
+
+4. convert the spec into a detailed to-do list
+
+5. create the slash command 
+
+6. add batch processing for multiple channels
+

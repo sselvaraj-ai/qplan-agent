@@ -1,0 +1,48 @@
+Team,Engineer,Role,Location,Q1 Dev Days,Q1 Holidays,Q1 FTO Days,Hero %,KTLO %,TOTAL Capacity,Available Capacity
+ProdEng,Amit Zala,P4,IND,65,4,3,10%,25%,37.70,-2.30
+ProdEng,Ashish Kumar,P3,IND,65,4,8,5%,20%,39.75,19.75
+ProdEng,Shobhit Maheshwari,P2-I,IND,65,4,7,5%,15%,43.20,23.20
+ProdEng,Harsh Chourasia,P2-I,IND,65,4,5,5%,10%,47.60,27.60
+ProdEng,Yeshwanth C,P2-I,IND,65,4,6,5%,0%,52.25,#REF!
+CSI,Pranav Shukla,P2-I,IND,65,4,15,5%,,,
+CSI,Harsh Bhardwaj,P2-I,IND,65,4,3,5%,,,
+CSI,Saurabh Arya,P2-I,IND,65,4,3,5%,,,
+DPI,Anushree ,P2-II,IND,65,3,4,15%,15%,40.60,
+DPI,Harsh,P3,IND,65,3,5,15%,15%,39.90,
+DPI,Harshit,P2-II,IND,65,3,4,15%,15%,40.60,
+DPI,Praveen,,IND,65,3,4,0%,0%,58.00,
+DPI,Rishav,P2-II,IND,65,3,5,15%,15%,39.90,39.90
+DPI,Shardul,P3,IND,65,3,5,0%,0%,57.00,57.00
+DPI,Sushil,,IND,65,3,4,0%,0%,58.00,
+DPI,Sriram,P2-II,IND,65,3,4,15%,15%,40.60,
+DPI,Sukruthi,,IND,65,3,4,0%,0%,58.00,
+DPI,Susendra,P4,IND,65,3,4,15%,15%,40.60,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,"1,170",62,93,8%,11%,693.70,553.70
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+Team,Project List, Work Bucket,Project Size,Est Sprints,Est Dev Days,CPE Driven,Owning Engineer,STL,,
+DPI,Automated Force Rebuild M1.1 Enhancements,Eng Efficiency,XS,1,10,Yes,Rishav,STL Leader Name,,
+DPI,Automated Force Rebuild M1.2,Eng Efficiency,L,4,40,Yes,Shardul,STL Leader Name,,
+DPI,GC UI. Shared component epic?,New Feature,S,2,20,Yes,Anushree ,STL Leader Name,,
+DPI,EUP,New Feature,S,2,20,Yes,Harshit,STL Leader Name,,
+DPI,GHE,Eng Efficiency,L,2,20,Yes,Harsh,STL Leader Name,,
+DPI,Pipeline Metrics,Eng Efficiency,S,3,30,Yes,Sriram,STL Leader Name,,
+DPI,Code QL,,,,,,Sriram,,,
+ProdEng,,New Feature,L,,,Yes,Amit Zala,,,
+ProdEng,,Eng Efficiency,XL,,,Yes,Amit Zala,,,
+ProdEng,,Eng Efficiency,XL,,,Yes,Amit Zala,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,140,,,,,
